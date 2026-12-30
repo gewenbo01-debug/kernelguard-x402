@@ -1,0 +1,32 @@
+{
+  "name": "kernelguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-DB Linux glibc (CVE-2026-136270) & ConfusedTCP (CVE-2026-157840) exposure scanner, Dockerfile/sysctl CI gate & zero-downtime mitigation generator via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "kernelguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "cve-2026-136270",
+    "cve-2026-157840",
+    "glibc-lpe",
+    "confusedtcp",
+    "linux-hardening",
+    "dockerfile-security",
+    "sysctl-audit",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
