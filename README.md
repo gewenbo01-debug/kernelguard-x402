@@ -1,5 +1,7 @@
 # KernelGuard x402 — Linux glibc (`CVE-2026-136270`) & ConfusedTCP (`CVE-2026-157840`) Scanner
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-kernelguard-x402-bc8f70de/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-kernelguard-x402-bc8f70de)
+
 Zero-dependency `<5ms` Linux host, `Dockerfile`, `os-release`, `dpkg`/`rpm`, and `sysctl` exposure firewall + zero-downtime mitigation generator, served via Web UI, Streamable HTTP MCP (`/mcp`), Base USDC x402 API, and offline CLI (`--stdio` / `--scan-dir`).
 
 ## Links
