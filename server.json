@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/kernelguard-x402",
-  "description": "Linux glibc CVE-2026-136270 & ConfusedTCP CVE-2026-157840 exposure scanner, Dockerfile/sysctl CI gate & mitigation generator.",
+  "description": "Linux glibc CVE-2026-136270 & ConfusedTCP CVE-2026-157840 scanner, CI gate & patch generator.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/kernelguard-x402",
     "source": "github"
